@@ -1,0 +1,13 @@
+{
+  "app_name": "Simunilock tools",
+  "version": "1.0.0",
+  "author": "Simeon Cikuna",
+  "dark_theme": true,
+  "language": "fr",
+  "tools": {
+    "adb": "adb",
+    "fastboot": "fastboot",
+    "mtk": "python3 ~/mtkclient/mtk.py",
+    "edl": "edl"
+  }
+}
